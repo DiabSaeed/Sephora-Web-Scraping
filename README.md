@@ -1,4 +1,4 @@
-# Sephora Product Scraper
+# Market-Intelligence-Data-Pipeline
 
 ## Project Overview
 This is a Python project that scrapes detailed product data from the Sephora website. It demonstrates advanced web scraping techniques using Selenium, image processing, multithreading, and structured data storage in SQLite and Excel.
